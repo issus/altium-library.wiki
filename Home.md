@@ -5,7 +5,7 @@
 When new views are created for new component types (example: Adding the new Aluminium TH capacitors type), the DbLib file will be updated, and this will also overwrite your connection string location. Most updates like this are pushed from a library at D:\altium-library. Git is not always able to merge these changes automatically!
 
 ## Setting up the connection
-0. Open `Celestial Library Database Connection.udl.txt` and replace the connection string with the one you were emailed.
+0. Open `Celestial Library Database Connection.udl.txt` and replace the connection string with the one you were emailed, or the connection string for your own local database. See the main readme.
 0. Remove the `.txt` extension from `Celestial Library Database Connection.udl.txt`. The file should now be named `Celestial Library Database Connection.udl`.
 0. Open the udl-file by double-clicking it. It should open a new window like shown in the image below, obviously with your actual information. If you can not open this file but get an error, go to the [Error messages](#Error messages) section before proceeding to the next step.
    ![Data Link Properties][DataLinkProperties_img]  
