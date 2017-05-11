@@ -5,9 +5,9 @@
 When new views are created for new component types (example: Adding the new Aluminium TH capacitors type), the DbLib file will be updated, and this will also overwrite your connection string location. Most updates like this are pushed from a library at D:\altium-library. Git is not always able to merge these changes automatically!
 
 ## Setting up the connection
-0. Open `Celestial Library Database Connection.udl.txt` and replace the connection string with the one you were emailed, or the connection string for your own local database. See the main readme.
-0. Remove the `.txt` extension from `Celestial Library Database Connection.udl.txt`. The file should now be named `Celestial Library Database Connection.udl`.
-0. Open the udl-file by double-clicking it. It should open a new window like shown in the image below, obviously with your actual information. If you can not open this file but get an error, go to the [Error messages](#Error messages) section before proceeding to the next step.
+0. Download the desktop manager here: https://github.com/issus/CelestialADB-Desktop
+0. Follow the instructions on the project page above.
+0. Open the created udl-file by double-clicking it. It should open a new window like shown in the image below, obviously with your actual information. If you can not open this file but get an error, go to the [Error messages](#Error messages) section before proceeding to the next step.
    ![Data Link Properties][DataLinkProperties_img]  
 0. Hit the *Test Connection* button to verify that the connection is working. If everything is set up correctly you should see a pop-up window with the message *Test connection succeeded*. At this moment you have got a successful connection to the database and can proceed with the next step. If the test connection did not succeeded, go to the [Error messages](#error-messages) section before proceeding to the next step.
 
@@ -16,9 +16,7 @@ When new views are created for new component types (example: Adding the new Alum
 
 ## Adding the library to Altium Designer
 0. Open `Celestial Library Database.DbLib`
-0. Under *Use Data Link File* click on `Browse` and select the `*.udl` file created earlier and open it.  
-   ![Browse data link file][BrowseDataLinkFile_img]  
-   ![Select data link file][SelectDataLinkFile_img]  
+0. The desktop manager should have setup the path to the connection file automatically. Check that it is correct.
 0. Click on `Connect` to make the connection to the database. If it works correctly you will now see the database fields and tables. Now is also a good time to save the file.  
    ![Connect to database][ConnectToDatabase_img]  
    ![Database connected, showing table views and database fields][DatabaseConnectedTableAndFields_img]  
@@ -53,7 +51,7 @@ When new views are created for new component types (example: Adding the new Alum
 ### Named Pipes Provider
 ![Could not open a connection to SQL Server[53].][ErrorNamedPipesProvider_img]  
 **Error cause:** The *Data Source* provided in the udl-file is not correct.  
-**Solution:** Make sure the *Data Source* provided in the udl-file is correct and your IP has access to the database.
+**Solution:** Make sure the *Data Source* provided in the udl-file is correct and your IP has access to the database. Ensure your university or organisation has a firewall rule to allow TCP 1433 (MSSQL) out from your computer to the database.
 
 ### Login failed
 ![Login failed for user ...][ErrorLoginFailed1_img]
